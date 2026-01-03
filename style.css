@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: lightgreen;
+}
+
+/* Header */
+header {
+    background-color: yellowgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}   
+
+/* Navigation */
+nav {
+    background-color: paleturquoise;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: peachpuff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    background-color: #198754;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #157347;
+}
+
+/* Services List */
+ul {
+    list-style: none;
+    padding: 0;
+}
+ul li a {
+    text-decoration: none;
+    color: goldenrod;
+    font-weight: bold;
+}
+
+ul li a:hover {
+    color: #198754;
+}
+
+
+ul li {
+    background: midnightblue;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
